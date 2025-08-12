@@ -1,5 +1,9 @@
 # PMPML Performance & Resilience Analysis (2019-2021)
+### ✨ Live Dashboard
 
+You can view and interact with the full dashboard on Tableau Public:
+
+[➡️ Interact with the Live Dashboard] (https://public.tableau.com/views/PMPMLPerformanceResilienceAnalysis2019-2021/Dashboard2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 ## 🎯 Objective
 
 This project analyzes the operational performance and resilience of the Pune Mahanagar Parivahan Mahamandal Limited (PMPML) from 2019 to 2021. The primary goal is to understand the impact of the COVID-19 pandemic on ridership, revenue, and key performance indicators, and to identify trends that can inform future strategy.
