@@ -1,0 +1,337 @@
+Date,Particulars,Unit,PMPML,HIRED,TOTAL
+2019-04-01,"Avg. vehicles on road Per Day",Nos.,664,808,1472
+2019-04-01,"Avg. vehicles off road per day",Nos.,298,111,409
+2019-04-01,"Avg. Spare vehicle per day",Nos.,80,0,80
+2019-04-01,"% of Spare",%,8.27,0,5.43
+2019-04-01,"Avg. W/S vehicle per day",Nos.,218,111,329
+2019-04-01,"% of W/S",%,22.56,12.08,22.33
+2019-04-01,"Total Eff. K.M.",Kms.,4179782,4923190,9102972
+2019-04-01,"Daily Avg. Eff. K.M.",Kms.,139326,164106,303432
+2019-04-01,"Vehicle Utilisation",Kms.,210,203,206
+2019-04-01,"Total Earning",Rs.,314949575,355108420,670057995
+2019-04-01,"Daily Avg. Earning",Rs.,10498319,11836947,22335267
+2019-04-01,"E.P.K.M.",Rs.,75.35,72.13,73.61
+2019-04-01,"Total no. of breakdown",Nos.,1153,303,1456
+2019-04-01,"Breakdown rate per 10000 Kms",Rate,2.76,0.62,1.6
+2019-05-01,"Avg. vehicles on road Per Day",Nos.,687,814,1501
+2019-05-01,"Avg. vehicles off road per day",Nos.,276,105,381
+2019-05-01,"Avg. Spare vehicle per day",Nos.,75,0,75
+2019-05-01,"% of Spare",%,7.75,0,5
+2019-05-01,"Avg. W/S vehicle per day",Nos.,201,105,306
+2019-05-01,"% of W/S",%,20.81,11.41,20.39
+2019-05-01,"Total Eff. K.M.",Kms.,4435868,5171120,9606988
+2019-05-01,"Daily Avg. Eff. K.M.",Kms.,143092,166810,309903
+2019-05-01,"Vehicle Utilisation",Kms.,208,205,206
+2019-05-01,"Total Earning",Rs.,343048555,383182555,726231110
+2019-05-01,"Daily Avg. Earning",Rs.,11066082,12360728,23426810
+2019-05-01,"E.P.K.M.",Rs.,77.34,74.1,75.6
+2019-05-01,"Total no. of breakdown",Nos.,1354,297,1651
+2019-05-01,"Breakdown rate per 10000 Kms",Rate,3.05,0.57,1.72
+2019-06-01,"Avg. vehicles on road Per Day",Nos.,689,831,1520
+2019-06-01,"Avg. vehicles off road per day",Nos.,274,88,362
+2019-06-01,"Avg. Spare vehicle per day",Nos.,79,0,79
+2019-06-01,"% of Spare",%,8.17,0,5.2
+2019-06-01,"Avg. W/S vehicle per day",Nos.,195,88,283
+2019-06-01,"% of W/S",%,20.21,9.57,18.62
+2019-06-01,"Total Eff. K.M.",Kms.,4442621,5297290,9739911
+2019-06-01,"Daily Avg. Eff. K.M.",Kms.,148087,176576,324664
+2019-06-01,"Vehicle Utilisation",Kms.,215,212,214
+2019-06-01,"Total Earning",Rs.,343997095,394749210,738746305
+2019-06-01,"Daily Avg. Earning",Rs.,11466570,13158307,24624877
+2019-06-01,"E.P.K.M.",Rs.,77.43,74.52,75.85
+2019-06-01,"Total no. of breakdown",Nos.,1451,343,1794
+2019-06-01,"Breakdown rate per 10000 Kms",Rate,3.27,0.65,1.84
+2019-07-01,"Avg. vehicles on road Per Day",Nos.,695,821,1516
+2019-07-01,"Avg. vehicles off road per day",Nos.,268,98,366
+2019-07-01,"Avg. Spare vehicle per day",Nos.,82,0,82
+2019-07-01,"% of Spare",%,8.52,0,5.41
+2019-07-01,"Avg. W/S vehicle per day",Nos.,186,98,284
+2019-07-01,"% of W/S",%,19.32,10.66,18.73
+2019-07-01,"Total Eff. K.M.",Kms.,4561081,5272186,9833267
+2019-07-01,"Daily Avg. Eff. K.M.",Kms.,147132,169990,317122
+2019-07-01,"Vehicle Utilisation",Kms.,212,207,209
+2019-07-01,"Total Earning",Rs.,353239490,396001700,749241190
+2019-07-01,"Daily Avg. Earning",Rs.,11394822,12774248,24169071
+2019-07-01,"E.P.K.M.",Rs.,77.45,75.11,76.19
+2019-07-01,"Total no. of breakdown",Nos.,1540,391,1931
+2019-07-01,"Breakdown rate per 10000 Kms",Rate,3.38,0.74,1.96
+2019-08-01,"Avg. vehicles on road Per Day",Nos.,665,807,1472
+2019-08-01,"Avg. vehicles off road per day",Nos.,298,112,410
+2019-08-01,"Avg. Spare vehicle per day",Nos.,81,0,81
+2019-08-01,"% of Spare",%,8.41,0,5.5
+2019-08-01,"Avg. W/S vehicle per day",Nos.,217,112,329
+2019-08-01,"% of W/S",%,22.53,12.18,22.35
+2019-08-01,"Total Eff. K.M.",Kms.,4255152,4977931,9233083
+2019-08-01,"Daily Avg. Eff. K.M.",Kms.,137263,160578,297841
+2019-08-01,"Vehicle Utilisation",Kms.,206,199,202
+2019-08-01,"Total Earning",Rs.,329380965,372554705,701935670
+2019-08-01,"Daily Avg. Earning",Rs.,10625192,12017894,22643086
+2019-08-01,"E.P.K.M.",Rs.,77.41,74.84,76.02
+2019-08-01,"Total no. of breakdown",Nos.,1331,343,1674
+2019-08-01,"Breakdown rate per 10000 Kms",Rate,3.13,0.69,1.81
+2019-09-01,"Avg. vehicles on road Per Day",Nos.,688,819,1507
+2019-09-01,"Avg. vehicles off road per day",Nos.,275,100,375
+2019-09-01,"Avg. Spare vehicle per day",Nos.,83,0,83
+2019-09-01,"% of Spare",%,8.62,0,5.51
+2019-09-01,"Avg. W/S vehicle per day",Nos.,192,100,292
+2019-09-01,"% of W/S",%,19.94,10.88,19.38
+2019-09-01,"Total Eff. K.M.",Kms.,4480581,5186636,9667217
+2019-09-01,"Daily Avg. Eff. K.M.",Kms.,149353,172888,322241
+2019-09-01,"Vehicle Utilisation",Kms.,217,211,214
+2019-09-01,"Total Earning",Rs.,342200235,395066925,737267160
+2019-09-01,"Daily Avg. Earning",Rs.,11406675,13168898,24575572
+2019-09-01,"E.P.K.M.",Rs.,76.37,76.17,76.26
+2019-09-01,"Total no. of breakdown",Nos.,1565,391,1956
+2019-09-01,"Breakdown rate per 10000 Kms",Rate,3.5,0.75,2.02
+2019-10-01,"Avg. vehicles on road Per Day",Nos.,680,808,1488
+2019-10-01,"Avg. vehicles off road per day",Nos.,283,111,394
+2019-10-01,"Avg. Spare vehicle per day",Nos.,80,0,80
+2019-10-01,"% of Spare",%,8.31,0,5.38
+2019-10-01,"Avg. W/S vehicle per day",Nos.,203,111,314
+2019-10-01,"% of W/S",%,21.08,12.08,21.1
+2019-10-01,"Total Eff. K.M.",Kms.,4484051,5156636,9640687
+2019-10-01,"Daily Avg. Eff. K.M.",Kms.,144647,166343,310990
+2019-10-01,"Vehicle Utilisation",Kms.,213,206,209
+2019-10-01,"Total Earning",Rs.,344212970,391942360,736155330
+2019-10-01,"Daily Avg. Earning",Rs.,11103644,12643302,23746946
+2019-10-01,"E.P.K.M.",Rs.,76.76,76,76.36
+2019-10-01,"Total no. of breakdown",Nos.,1346,380,1726
+2019-10-01,"Breakdown rate per 10000 Kms",Rate,3,0.74,1.79
+2019-11-01,"Avg. vehicles on road Per Day",Nos.,694,807,1501
+2019-11-01,"Avg. vehicles off road per day",Nos.,269,112,381
+2019-11-01,"Avg. Spare vehicle per day",Nos.,82,0,82
+2019-11-01,"% of Spare",%,8.51,0,5.46
+2019-11-01,"Avg. W/S vehicle per day",Nos.,187,112,299
+2019-11-01,"% of W/S",%,19.42,12.18,19.92
+2019-11-01,"Total Eff. K.M.",Kms.,4587421,5110515,9697936
+2019-11-01,"Daily Avg. Eff. K.M.",Kms.,152914,170351,323265
+2019-11-01,"Vehicle Utilisation",Kms.,220,211,215
+2019-11-01,"Total Earning",Rs.,355743450,387063415,742806865
+2019-11-01,"Daily Avg. Earning",Rs.,11858115,12902114,24760229
+2019-11-01,"E.P.K.M.",Rs.,77.55,75.74,76.59
+2019-11-01,"Total no. of breakdown",Nos.,1390,367,1757
+2019-11-01,"Breakdown rate per 10000 Kms",Rate,3.03,0.72,1.81
+2019-12-01,"Avg. vehicles on road Per Day",Nos.,703,812,1515
+2019-12-01,"Avg. vehicles off road per day",Nos.,260,107,367
+2019-12-01,"Avg. Spare vehicle per day",Nos.,83,0,83
+2019-12-01,"% of Spare",%,8.62,0,5.48
+2019-12-01,"Avg. W/S vehicle per day",Nos.,177,107,284
+2019-12-01,"% of W/S",%,18.38,11.64,18.75
+2019-12-01,"Total Eff. K.M.",Kms.,4734896,5156636,9891532
+2019-12-01,"Daily Avg. Eff. K.M.",Kms.,152739,166343,319082
+2019-12-01,"Vehicle Utilisation",Kms.,217,205,211
+2019-12-01,"Total Earning",Rs.,378417755,395460515,773878270
+2019-12-01,"Daily Avg. Earning",Rs.,12206024,12756791,24962815
+2019-12-01,"E.P.K.M.",Rs.,79.92,76.69,78.24
+2019-12-01,"Total no. of breakdown",Nos.,1581,392,1973
+2019-12-01,"Breakdown rate per 10000 Kms",Rate,3.34,0.76,1.99
+2020-01-01,"Avg. vehicles on road Per Day",Nos.,713,813,1526
+2020-01-01,"Avg. vehicles off road per day",Nos.,250,106,356
+2020-01-01,"Avg. Spare vehicle per day",Nos.,84,0,84
+2020-01-01,"% of Spare",%,8.72,0,5.5
+2020-01-01,"Avg. W/S vehicle per day",Nos.,166,106,272
+2020-01-01,"% of W/S",%,17.24,11.53,17.82
+2020-01-01,"Total Eff. K.M.",Kms.,4762111,5159782,9921893
+2020-01-01,"Daily Avg. Eff. K.M.",Kms.,153616,166445,320061
+2020-01-01,"Vehicle Utilisation",Kms.,215,205,210
+2020-01-01,"Total Earning",Rs.,390196235,398573420,788769655
+2020-01-01,"Daily Avg. Earning",Rs.,12586975,12857207,25444182
+2020-01-01,"E.P.K.M.",Rs.,81.94,77.25,79.5
+2020-01-01,"Total no. of breakdown",Nos.,1422,398,1820
+2020-01-01,"Breakdown rate per 10000 Kms",Rate,2.99,0.77,1.83
+2020-02-01,"Avg. vehicles on road Per Day",Nos.,713,814,1527
+2020-02-01,"Avg. vehicles off road per day",Nos.,250,105,355
+2020-02-01,"Avg. Spare vehicle per day",Nos.,83,0,83
+2020-02-01,"% of Spare",%,8.62,0,5.44
+2020-02-01,"Avg. W/S vehicle per day",Nos.,167,105,272
+2020-02-01,"% of W/S",%,17.34,11.41,17.81
+2020-02-01,"Total Eff. K.M.",Kms.,4480581,4901515,9382096
+2020-02-01,"Daily Avg. Eff. K.M.",Kms.,154503,169018,323521
+2020-02-01,"Vehicle Utilisation",Kms.,217,208,212
+2020-02-01,"Total Earning",Rs.,366127110,379963415,746090525
+2020-02-01,"Daily Avg. Earning",Rs.,12625073,13102187,25727260
+2020-02-01,"E.P.K.M.",Rs.,81.71,77.52,79.52
+2020-02-01,"Total no. of breakdown",Nos.,1279,350,1629
+2020-02-01,"Breakdown rate per 10000 Kms",Rate,2.85,0.71,1.74
+2020-03-01,"Avg. vehicles on road Per Day",Nos.,530,642,1172
+2020-03-01,"Avg. vehicles off road per day",Nos.,433,277,710
+2020-03-01,"Avg. Spare vehicle per day",Nos.,84,0,84
+2020-03-01,"% of Spare",%,8.72,0,7.17
+2020-03-01,"Avg. W/S vehicle per day",Nos.,349,277,626
+2020-03-01,"% of W/S",%,36.24,30.13,35.75
+2020-03-01,"Total Eff. K.M.",Kms.,3121515,3649782,6771297
+2020-03-01,"Daily Avg. Eff. K.M.",Kms.,100694,117735,218429
+2020-03-01,"Vehicle Utilisation",Kms.,180,183,186
+2020-03-01,"Total Earning",Rs.,222687110,248463420,471150530
+2020-03-01,"Daily Avg. Earning",Rs.,7183455,8014949,15198404
+2020-03-01,"E.P.K.M.",Rs.,71.34,68.08,69.58
+2020-03-01,"Total no. of breakdown",Nos.,783,230,1013
+2020-03-01,"Breakdown rate per 10000 Kms",Rate,2.51,0.63,1.5
+2020-04-01,"Avg. vehicles on road Per Day",Nos.,96,160,256
+2020-04-01,"Avg. vehicles off road per day",Nos.,867,759,1626
+2020-04-01,"Avg. Spare vehicle per day",Nos.,75,0,75
+2020-04-01,"% of Spare",%,7.78,0,4.61
+2020-04-01,"Avg. W/S vehicle per day",Nos.,792,759,1551
+2020-04-01,"% of W/S",%,82.18,82.59,82.35
+2020-04-01,"Total Eff. K.M.",Kms.,410152,593786,1003938
+2020-04-01,"Daily Avg. Eff. K.M.",Kms.,13672,19793,33465
+2020-04-01,"Vehicle Utilisation",Kms.,142,124,131
+2020-04-01,"Total Earning",Rs.,24773450,21034210,45807660
+2020-04-01,"Daily Avg. Earning",Rs.,825782,701140,1526922
+2020-04-01,"E.P.K.M.",Rs.,60.4,35.42,45.63
+2020-04-01,"Total no. of breakdown",Nos.,98,39,137
+2020-04-01,"Breakdown rate per 10000 Kms",Rate,2.39,0.66,1.36
+2020-05-01,"Avg. vehicles on road Per Day",Nos.,133,184,317
+2020-05-01,"Avg. vehicles off road per day",Nos.,830,735,1565
+2020-05-01,"Avg. Spare vehicle per day",Nos.,75,0,75
+2020-05-01,"% of Spare",%,7.78,0,4.79
+2020-05-01,"Avg. W/S vehicle per day",Nos.,755,735,1490
+2020-05-01,"% of W/S",%,78.32,79.98,79.1
+2020-05-01,"Total Eff. K.M.",Kms.,584636,739211,1323847
+2020-05-01,"Daily Avg. Eff. K.M.",Kms.,18859,23846,42705
+2020-05-01,"Vehicle Utilisation",Kms.,142,129,135
+2020-05-01,"Total Earning",Rs.,43542110,34592535,78134645
+2020-05-01,"Daily Avg. Earning",Rs.,1404584,1115888,2520472
+2020-05-01,"E.P.K.M.",Rs.,74.48,46.79,59.02
+2020-05-01,"Total no. of breakdown",Nos.,160,54,214
+2020-05-01,"Breakdown rate per 10000 Kms",Rate,2.74,0.73,1.62
+2020-06-01,"Avg. vehicles on road Per Day",Nos.,172,217,389
+2020-06-01,"Avg. vehicles off road per day",Nos.,791,702,1493
+2020-06-01,"Avg. Spare vehicle per day",Nos.,75,0,75
+2020-06-01,"% of Spare",%,7.79,0,5.02
+2020-06-01,"Avg. W/S vehicle per day",Nos.,716,702,1418
+2020-06-01,"% of W/S",%,74.35,76.39,75.18
+2020-06-01,"Total Eff. K.M.",Kms.,808921,885436,1694357
+2020-06-01,"Daily Avg. Eff. K.M.",Kms.,26964,29515,56479
+2020-06-01,"Vehicle Utilisation",Kms.,157,136,145
+2020-06-01,"Total Earning",Rs.,58925350,42103421,101028771
+2020-06-01,"Daily Avg. Earning",Rs.,1964178,1403447,3367626
+2020-06-01,"E.P.K.M.",Rs.,72.84,47.55,59.62
+2020-06-01,"Total no. of breakdown",Nos.,253,88,341
+2020-06-01,"Breakdown rate per 10000 Kms",Rate,3.13,0.99,2.01
+2020-07-01,"Avg. vehicles on road Per Day",Nos.,229,310,539
+2020-07-01,"Avg. vehicles off road per day",Nos.,734,609,1343
+2020-07-01,"Avg. Spare vehicle per day",Nos.,75,0,75
+2020-07-01,"% of Spare",%,7.79,0,5.58
+2020-07-01,"Avg. W/S vehicle per day",Nos.,659,609,1268
+2020-07-01,"% of W/S",%,68.43,66.27,67.3
+2020-07-01,"Total Eff. K.M.",Kms.,1139211,1356436,2495647
+2020-07-01,"Daily Avg. Eff. K.M.",Kms.,36749,43756,80505
+2020-07-01,"Vehicle Utilisation",Kms.,160,141,149
+2020-07-01,"Total Earning",Rs.,80103421,65925350,146028771
+2020-07-01,"Daily Avg. Earning",Rs.,2583981,2126624,4710606
+2020-07-01,"E.P.K.M.",Rs.,70.32,48.6,58.51
+2020-07-01,"Total no. of breakdown",Nos.,360,105,465
+2020-07-01,"Breakdown rate per 10000 Kms",Rate,3.16,0.77,1.86
+2020-08-01,"Avg. vehicles on road Per Day",Nos.,289,376,665
+2020-08-01,"Avg. vehicles off road per day",Nos.,674,543,1217
+2020-08-01,"Avg. Spare vehicle per day",Nos.,75,0,75
+2020-08-01,"% of Spare",%,7.78,0,6.16
+2020-08-01,"Avg. W/S vehicle per day",Nos.,599,543,1142
+2020-08-01,"% of W/S",%,62.18,59.08,60.67
+2020-08-01,"Total Eff. K.M.",Kms.,1495436,1702152,3197588
+2020-08-01,"Daily Avg. Eff. K.M.",Kms.,48240,54908,103148
+2020-08-01,"Vehicle Utilisation",Kms.,167,146,155
+2020-08-01,"Total Earning",Rs.,96925350,82103421,179028771
+2020-08-01,"Daily Avg. Earning",Rs.,3126624,2648497,5775122
+2020-08-01,"E.P.K.M.",Rs.,64.81,48.23,56
+2020-08-01,"Total no. of breakdown",Nos.,436,152,588
+2020-08-01,"Breakdown rate per 10000 Kms",Rate,2.92,0.89,1.84
+2020-09-01,"Avg. vehicles on road Per Day",Nos.,425,510,935
+2020-09-01,"Avg. vehicles off road per day",Nos.,538,409,947
+2020-09-01,"Avg. Spare vehicle per day",Nos.,75,0,75
+2020-09-01,"% of Spare",%,7.78,0,8.01
+2020-09-01,"Avg. W/S vehicle per day",Nos.,463,409,872
+2020-09-01,"% of W/S",%,48.03,44.5,46.33
+2020-09-01,"Total Eff. K.M.",Kms.,2356436,2489211,4845647
+2020-09-01,"Daily Avg. Eff. K.M.",Kms.,78548,82974,161522
+2020-09-01,"Vehicle Utilisation",Kms.,185,163,173
+2020-09-01,"Total Earning",Rs.,135925350,115436211,251361561
+2020-09-01,"Daily Avg. Earning",Rs.,4530845,3847874,8378719
+2020-09-01,"E.P.K.M.",Rs.,57.68,46.38,51.87
+2020-09-01,"Total no. of breakdown",Nos.,640,199,839
+2020-09-01,"Breakdown rate per 10000 Kms",Rate,2.72,0.8,1.73
+2020-10-01,"Avg. vehicles on road Per Day",Nos.,519,602,1121
+2020-10-01,"Avg. vehicles off road per day",Nos.,444,317,761
+2020-10-01,"Avg. Spare vehicle per day",Nos.,75,0,75
+2020-10-01,"% of Spare",%,7.79,0,6.69
+2020-10-01,"Avg. W/S vehicle per day",Nos.,369,317,686
+2020-10-01,"% of W/S",%,38.32,34.49,36.45
+2020-10-01,"Total Eff. K.M.",Kms.,3089211,3105436,6194647
+2020-10-01,"Daily Avg. Eff. K.M.",Kms.,99652,100175,199827
+2020-10-01,"Vehicle Utilisation",Kms.,192,166,178
+2020-10-01,"Total Earning",Rs.,175436211,146925350,322361561
+2020-10-01,"Daily Avg. Earning",Rs.,5659233,4739527,10398760
+2020-10-01,"E.P.K.M.",Rs.,56.79,47.31,52.04
+2020-10-01,"Total no. of breakdown",Nos.,732,236,968
+2020-10-01,"Breakdown rate per 10000 Kms",Rate,2.37,0.76,1.56
+2020-11-01,"Avg. vehicles on road Per Day",Nos.,589,738,1327
+2020-11-01,"Avg. vehicles off road per day",Nos.,374,181,555
+2020-11-01,"Avg. Spare vehicle per day",Nos.,75,0,75
+2020-11-01,"% of Spare",%,7.78,0,5.65
+2020-11-01,"Avg. W/S vehicle per day",Nos.,299,181,480
+2020-11-01,"% of W/S",%,31.05,19.69,25.49
+2020-11-01,"Total Eff. K.M.",Kms.,3589211,4002152,7591363
+2020-11-01,"Daily Avg. Eff. K.M.",Kms.,119640,133405,253045
+2020-11-01,"Vehicle Utilisation",Kms.,203,181,191
+2020-11-01,"Total Earning",Rs.,208925350,192103421,401028771
+2020-11-01,"Daily Avg. Earning",Rs.,6964178,6403447,13367626
+2020-11-01,"E.P.K.M.",Rs.,58.21,48,52.83
+2020-11-01,"Total no. of breakdown",Nos.,805,263,1068
+2020-11-01,"Breakdown rate per 10000 Kms",Rate,2.24,0.66,1.41
+2020-12-01,"Avg. vehicles on road Per Day",Nos.,613,763,1376
+2020-12-01,"Avg. vehicles off road per day",Nos.,350,156,506
+2020-12-01,"Avg. Spare vehicle per day",Nos.,75,0,75
+2020-12-01,"% of Spare",%,7.78,0,5.45
+2020-12-01,"Avg. W/S vehicle per day",Nos.,275,156,431
+2020-12-01,"% of W/S",%,28.56,17,23.11
+2020-12-01,"Total Eff. K.M.",Kms.,3856436,4389211,8245647
+2020-12-01,"Daily Avg. Eff. K.M.",Kms.,124401,141587,265989
+2020-12-01,"Vehicle Utilisation",Kms.,203,186,193
+2020-12-01,"Total Earning",Rs.,231034211,215436211,446470422
+2020-12-01,"Daily Avg. Earning",Rs.,7452716,6949555,14402272
+2020-12-01,"E.P.K.M.",Rs.,59.91,49.08,54.15
+2020-12-01,"Total no. of breakdown",Nos.,836,299,1135
+2020-12-01,"Breakdown rate per 10000 Kms",Rate,2.17,0.68,1.38
+2021-01-01,"Avg. vehicles on road Per Day",Nos.,625,785,1410
+2021-01-01,"Avg. vehicles off road per day",Nos.,338,134,472
+2021-01-01,"Avg. Spare vehicle per day",Nos.,75,0,75
+2021-01-01,"% of Spare",%,7.78,0,5.32
+2021-01-01,"Avg. W/S vehicle per day",Nos.,263,134,397
+2021-01-01,"% of W/S",%,27.31,14.58,21.09
+2021-01-01,"Total Eff. K.M.",Kms.,4002152,4592152,8594304
+2021-01-01,"Daily Avg. Eff. K.M.",Kms.,129102,148134,277236
+2021-01-01,"Vehicle Utilisation",Kms.,207,189,197
+2021-01-01,"Total Earning",Rs.,246925350,231034211,477959561
+2021-01-01,"Daily Avg. Earning",Rs.,7965334,7452716,15418050
+2021-01-01,"E.P.K.M.",Rs.,61.7,50.31,55.61
+2021-01-01,"Total no. of breakdown",Nos.,902,305,1207
+2021-01-01,"Breakdown rate per 10000 Kms",Rate,2.25,0.66,1.4
+2021-02-01,"Avg. vehicles on road Per Day",Nos.,630,788,1418
+2021-02-01,"Avg. vehicles off road per day",Nos.,333,131,464
+2021-02-01,"Avg. Spare vehicle per day",Nos.,75,0,75
+2021-02-01,"% of Spare",%,7.79,0,5.29
+2021-02-01,"Avg. W/S vehicle per day",Nos.,258,131,389
+2021-02-01,"% of W/S",%,26.79,14.25,20.67
+2021-02-01,"Total Eff. K.M.",Kms.,3756436,4325436,8081872
+2021-02-01,"Daily Avg. Eff. K.M.",Kms.,134158,154480,288638
+2021-02-01,"Vehicle Utilisation",Kms.,213,196,204
+2021-02-01,"Total Earning",Rs.,228925350,221543621,450468971
+2021-02-01,"Daily Avg. Earning",Rs.,8175905,7912272,16088178
+2021-02-01,"E.P.K.M.",Rs.,60.94,51.22,55.74
+2021-02-01,"Total no. of breakdown",Nos.,899,310,1209
+2021-02-01,"Breakdown rate per 10000 Kms",Rate,2.39,0.72,1.5
+2021-03-01,"Avg. vehicles on road Per Day",Nos.,628,782,1410
+2021-03-01,"Avg. vehicles off road per day",Nos.,335,137,472
+2021-03-01,"Avg. Spare vehicle per day",Nos.,75,0,75
+2021-03-01,"% of Spare",%,7.78,0,5.32
+2021-03-01,"Avg. W/S vehicle per day",Nos.,260,137,397
+2021-03-01,"% of W/S",%,27,14.91,21.09
+2021-03-01,"Total Eff. K.M.",Kms.,3989211,4489211,8478422
+2021-03-01,"Daily Avg. Eff. K.M.",Kms.,128684,144813,273497
+2021-03-01,"Vehicle Utilisation",Kms.,205,185,194
+2021-03-01,"Total Earning",Rs.,243253500,228925350,472178850
+2021-03-01,"Daily Avg. Earning",Rs.,7846887,7384689,15231576
+2021-03-01,"E.P.K.M.",Rs.,60.98,51,55.69
+2021-03-01,"Total no. of breakdown",Nos.,921,321,1242
+2021-03-01,"Breakdown rate per 10000 Kms",Rate,2.31,0.72,1.47

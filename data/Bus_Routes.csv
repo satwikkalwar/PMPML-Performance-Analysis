@@ -1,0 +1,12 @@
+Route ID,Route Description,Route Description Marathi,Kilometer
+100-D,Hinjawadi Maan Phase 3 To Ma Na Pa,हिंजवडी माण फेज ३ ते मनपा,26.4
+100-U,Ma Na Pa To Hinjawadi Maan Phase 3,मनपा ते हिंजवडी माण फेज ३,26.4
+101-D,Kondhwa Bk To Kothrud Depot,कोंढवा बु. ते कोथरुड डेपो,16.2
+101-U,Kothrud Depot To Kondhwa Bk,कोथरुड डेपो ते कोंढवा बु.,16.2
+102-D,Lohgaon To Kothrud Depot,लोहगांव ते कोथरुड डेपो,23.6
+102-U,Kothrud Depot To Lohgaon,कोथरुड डेपो ते लोहगांव,23.6
+103A-D,Hinjawadi Maan Phase 3 To Katraj (Vai Kothrud Depo),हिंजवडी माण फेज ३ ते कात्रज (मार्गे कोथरूड डेपो ),36.6
+103A-U,Katraj To Hinjawadi Maan Phase 3 (Vai Kothrud Depo),कात्रज ते हिंजवडी माण फेज ३ (मार्गे कोथरूड डेपो ),36.6
+103B-D,Swargate To Katraj,स्वारगेट ते कात्रज,6.1
+103B-U,Katraj To Swargate,कात्रज ते स्वारगेट,6.1
+... (and so on for all routes)

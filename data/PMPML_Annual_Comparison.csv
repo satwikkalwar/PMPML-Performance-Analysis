@@ -1,0 +1,30 @@
+Category,Metric,Unit,2023-24,2024-25
+Fleet,Total Vehicles Held (PMPML Own+PPP),Nos,995,1001
+Fleet,Hire Vehicles Per Day,Nos,1071,932
+Fleet,Total Vehicles Held Per Day (PMPML+Hired),Nos,2066,1933
+Operations,Total Avg. Veh- On Road Per Day,Nos,1658,1558
+Operations,Total Vehicles off Road Per Day,Nos,407,375
+Operations,Total Schedules Sanctioned Per Day,Nos,1823,1784
+Operations,Total Schedules Operated Per Day,Nos,1607,1481
+Performance,Total Eff.KM (Own+Hire),Nos,123918976,116760526
+Performance,Daily average Effective KM,Nos,338576,319892
+Performance,Effective KM Per Bus Per day,Nos,204.20,205.32
+Performance,Total Cancelled KM,Nos,13024708,17458277
+Financials,Passenger earning (Sale of Ticket),INR,4360491893,3984305702
+Financials,Average daily earning,INR,11913912,10915906
+Financials,Earning per KMs (EPK),INR,35.19,34.12
+Financials,Earning Per Vehicle Per day,INR,7185.35,7006.36
+Passengers,Avg.passenger travel per day,Nos,834764,770353
+Passengers,Passenger Per Bus Per day,Nos,503,494
+Safety,Accidents (PMPML Total),Nos,41,20
+Safety,Accidents (HIRED Total),Nos,77,33
+Safety,Accidents Rate per 1 Lakh KMs (PMPML),Rate,0.08,0.04
+Safety,Accidents Rate per 1 Lakh KMs (HIRED),Rate,0.10,0.05
+Workshop,Total no. of breakdown (PMPML Own),Nos,7705,6145
+Workshop,Breakdown rate per 10000 KMs,Rate,1.51,1.22
+Fuel,Diesel Consumption in litres (Own),Litres,1460457,1824382
+Fuel,Total CNG (PMPML Own+PPP),Kg,15466249,15219209
+Fuel,KMs per litre of Diesel (KMPL),KMPL,3.48,3.55
+Fuel,Total KMPG (Own+PPP),KMPG,2.96,2.89
+Routes,Total Number of routes,Nos,387,382
+Routes,Average route length in KMs,KMs,21.19,21.78
